@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CodeAlpha - Phishing Awareness Training</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>🛡️ Phishing Awareness Training</h1>
+<p>Learn | Identify | Stay Safe - CodeAlpha Cyber Security</p>
+</header>
+
+<div class="container">
+<div class="card">
+<h2>What is Phishing?</h2>
+<p>Phishing is a cyber attack where attackers pretend to be trusted companies (like Banks, Amazon, Google) and trick you to steal passwords, OTPs, and bank details.</p>
+</div>
+
+<div class="card">
+<h2>🚩 How to Recognize Phishing?</h2>
+<p>❌ <b>Fake Sender Email:</b> support@amaz0n.com (0 instead of o)</p>
+<p>❌ <b>Urgent Message:</b> "Your account will be blocked in 2 hours!"</p>
+<p>❌ <b>Fake Link:</b> Hover cheste link vere site ki velthundi</p>
+<p>❌ <b>Asks OTP / Password:</b> Real bank never asks OTP</p>
+<p>❌ <b>Bad Grammar:</b> Spelling mistakes ekkuva untai</p>
+</div>
+
+<div class="card">
+<h2>✅ Best Practices to Stay Safe</h2>
+<p>✔️ Link meeda click cheyakunda, official website lo type chesi vellandi</p>
+<p>✔️ OTP, Password evariki cheppakandi</p>
+<p>✔️ 2FA (Two Factor Authentication) ON cheyyandi</p>
+<p>✔️ Sender email address ni sariga check cheyyandi</p>
+</div>
+
+<div class="card quiz">
+<h2>🎯 Quick Quiz - Test Yourself!</h2>
+<p id="question">Q1: Bank nunchi "OTP cheppandi" ani call vaste em cheyali?</p>
+<button onclick="checkAnswer(1)">A) OTP cheppali</button>
+<button onclick="checkAnswer(2)">B) OTP cheppakudadu, call cut cheyali</button>
+<button onclick="checkAnswer(3)">C) Password kuda cheppali</button>
+<p id="result"></p>
+<button onclick="nextQuestion()" class="next">Next Question →</button>
+</div>
+
+<div class="card">
+<h2>Real-World Example</h2>
+<p><b>Example 1:</b> "Your Amazon order failed, click here to refund" - Fake link, money pothundi.</p>
+<p><b>Example 2:</b> "You won ₹1 Lakh lottery" - OTP adugutharu, account khaali avthundi.</p>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
